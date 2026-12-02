@@ -1,13 +1,13 @@
 [
   {
-    "title": "The Meeting Room Buyer’s Handbook: Choosing the Right Platform in 2027",
-    "link": "https://uctoday.com/the-meeting-room-buyers-handbook-choosing-the-right-platform-in-2027",
+    "title": "Meeting Room Interoperability Test Matrix: More Than Joining the Call",
+    "link": "https://uctoday.com/meeting-room-interoperability-test-matrix-more-than-joining-the-call",
     "source": "UC Today",
-    "published_at": "Tue, 17 Nov 2026 17:50:56 GMT",
-    "summary": "Choose the right meeting room platform in 2027 with UC Today’s buyer guide on Microsoft Teams, Cisco Webex Rooms, BYOM, BYOD and ROI.",
-    "keywords_matched": "meeting room(10), microsoft teams(10), cisco webex(10), cisco(5), teams(1), webex(2)",
-    "keyword_score": 38,
-    "created_at": "2026-11-18 00:30:47"
+    "published_at": "Tue, 01 Dec 2026 15:38:56 GMT",
+    "summary": "Why interoperability testing matters for Microsoft Teams, Zoom and Google Meet meeting rooms, from content sharing and captions to security and AI, in UC Today.",
+    "keywords_matched": "meeting room(10), microsoft teams(10), google meet(10), teams(1), zoom(1)",
+    "keyword_score": 32,
+    "created_at": "2026-12-02 00:30:28"
   },
   {
     "title": "How Is Diversified Rethinking Intelligent Meeting Room Design?",
@@ -20,14 +20,14 @@
     "created_at": "2026-11-27 00:30:21"
   },
   {
-    "title": "The UC Cost Playbook: Licenses, Stacks and Renewals",
-    "link": "https://uctoday.com/the-uc-cost-playbook-licenses-stacks-and-renewals",
+    "title": "Native Rooms or BYOM: Test the Trade-Offs Before Standardizing",
+    "link": "https://uctoday.com/native-rooms-or-byom-test-the-trade-offs-before-standardizing",
     "source": "UC Today",
-    "published_at": "Tue, 17 Nov 2026 17:23:47 GMT",
-    "summary": "Know the real UC TCO before renewal: licences, Microsoft Teams, UCaaS, telephony, room systems, AI add-ons and Intermedia at UC Today.",
-    "keywords_matched": "ucaas(10), microsoft teams(10), teams(1)",
-    "keyword_score": 21,
-    "created_at": "2026-11-18 00:30:47"
+    "published_at": "Tue, 01 Dec 2026 15:34:07 GMT",
+    "summary": "Why the native rooms vs BYOM decision matters: test Microsoft Teams Rooms, Zoom Rooms, audio, security and costs before standardising.",
+    "keywords_matched": "microsoft teams(10), zoom rooms(10), teams(1), zoom(1)",
+    "keyword_score": 22,
+    "created_at": "2026-12-02 00:30:28"
   },
   {
     "title": "Yealink’s Blueprint for AI, Collaboration and Trust",
@@ -50,6 +50,16 @@
     "created_at": "2026-11-21 00:31:17"
   },
   {
+    "title": "Communications Residency: Storage, Processing and Access Questions",
+    "link": "https://uctoday.com/communications-residency-storage-processing-and-access-questions",
+    "source": "UC Today",
+    "published_at": "Tue, 01 Dec 2026 16:22:44 GMT",
+    "summary": "Know what changed in UC data residency and why it matters: storage, processing, access and AI in Microsoft Teams, Zoom, Cisco, BT and Rainbow Premium. UC Today",
+    "keywords_matched": "microsoft teams(10), cisco(5), teams(1), zoom(1)",
+    "keyword_score": 17,
+    "created_at": "2026-12-02 00:30:28"
+  },
+  {
     "title": "Why Small Rooms Are Still Failing Hybrid Teams Today",
     "link": "https://uctoday.com/why-small-rooms-are-still-failing-hybrid-teams-today-insta360-cs-0256",
     "source": "UC Today",
@@ -58,6 +68,16 @@
     "keywords_matched": "meeting room(10), hybrid work(6), teams(1)",
     "keyword_score": 17,
     "created_at": "2026-11-20 00:31:03"
+  },
+  {
+    "title": "The Hidden Cost of Enterprise Collaboration Migration",
+    "link": "https://uctoday.com/the-hidden-cost-of-enterprise-collaboration-migration-akkadian-cs-0258",
+    "source": "UC Today",
+    "published_at": "Tue, 01 Dec 2026 13:31:00 GMT",
+    "summary": "Why migration can add technical debt: Akkadian Labs’ Ron Rosansky on governance, assessment and hybrid Webex, Microsoft Teams and Zoom estates in UC Today.",
+    "keywords_matched": "microsoft teams(10), teams(1), zoom(1), webex(2)",
+    "keyword_score": 14,
+    "created_at": "2026-12-02 00:30:28"
   },
   {
     "title": "This Week in UC&C: Ignite Turns AI Agents Into Teammates",
@@ -88,6 +108,16 @@
     "keywords_matched": "ucaas(10), teams(1)",
     "keyword_score": 11,
     "created_at": "2026-11-19 00:30:53"
+  },
+  {
+    "title": "A Hybrid Team Working Agreement You Can Actually Use",
+    "link": "https://uctoday.com/a-hybrid-team-working-agreement-you-can-actually-use",
+    "source": "UC Today",
+    "published_at": "Tue, 01 Dec 2026 16:04:12 GMT",
+    "summary": "A clearer hybrid working agreement helps teams fix availability, decisions and hand-offs; UC Today explains how to use policy, Owl Labs and Unilever.",
+    "keywords_matched": "hybrid work(6), teams(1)",
+    "keyword_score": 7,
+    "created_at": "2026-12-02 00:30:28"
   },
   {
     "title": "The Hybrid Work Blueprint: Making It Actually Work",
