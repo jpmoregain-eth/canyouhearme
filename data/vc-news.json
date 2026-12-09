@@ -40,6 +40,16 @@
     "created_at": "2026-12-01 00:30:52"
   },
   {
+    "title": "UC Cutover and Rollback: A Go/No-Go Checklist for Leaders",
+    "link": "https://uctoday.com/uc-cutover-and-rollback-a-go-no-go-checklist-for-leaders",
+    "source": "UC Today",
+    "published_at": "Tue, 08 Dec 2026 17:21:44 GMT",
+    "summary": "Avoid costly UC outage risk with a go/no-go cutover checklist and rollback plan for Microsoft Teams, Webex Calling, Cisco and Vonage, says UC Today.",
+    "keywords_matched": "microsoft teams(10), cisco(5), teams(1), webex(2)",
+    "keyword_score": 18,
+    "created_at": "2026-12-09 00:30:57"
+  },
+  {
     "title": "Communications Residency: Storage, Processing and Access Questions",
     "link": "https://uctoday.com/communications-residency-storage-processing-and-access-questions",
     "source": "UC Today",
@@ -48,6 +58,16 @@
     "keywords_matched": "microsoft teams(10), cisco(5), teams(1), zoom(1)",
     "keyword_score": 17,
     "created_at": "2026-12-02 00:30:28"
+  },
+  {
+    "title": "The Questions IT Should Ask Before Buying Meeting Room AV",
+    "link": "https://uctoday.com/the-questions-it-should-ask-before-buying-meeting-room-av-cs-0245",
+    "source": "UC Today",
+    "published_at": "Tue, 08 Dec 2026 13:31:00 GMT",
+    "summary": "Buyers should look beyond AV price to long-term ROI, standardisation and AI-ready support. UC Today on Shure, meeting room AV and collaboration platforms.",
+    "keywords_matched": "meeting room(10), collaboration platform(6)",
+    "keyword_score": 16,
+    "created_at": "2026-12-09 00:30:57"
   },
   {
     "title": "The Hidden Cost of Enterprise Collaboration Migration",
@@ -80,6 +100,16 @@
     "created_at": "2026-12-03 00:30:32"
   },
   {
+    "title": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial",
+    "link": "https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/",
+    "source": "Wired",
+    "published_at": "Tue, 08 Dec 2026 10:30:00 +0000",
+    "summary": "A jury will decide if special forces soldier Gannon Ken Van Dyke broke insider trading laws by betting on military actions on Polymarket. Whatever the verdict, it’s a landmark trial.",
+    "keywords_matched": "poly(8)",
+    "keyword_score": 8,
+    "created_at": "2026-12-09 00:31:04"
+  },
+  {
     "title": "A Hybrid Team Working Agreement You Can Actually Use",
     "link": "https://uctoday.com/a-hybrid-team-working-agreement-you-can-actually-use",
     "source": "UC Today",
@@ -88,5 +118,15 @@
     "keywords_matched": "hybrid work(6), teams(1)",
     "keyword_score": 7,
     "created_at": "2026-12-02 00:30:28"
+  },
+  {
+    "title": "Workplace Device Acceptance Tests: Audio, Video and Accessibility",
+    "link": "https://uctoday.com/workplace-device-acceptance-tests-audio-video-and-accessibility",
+    "source": "UC Today",
+    "published_at": "Tue, 08 Dec 2026 17:28:07 GMT",
+    "summary": "Device acceptance testing helps buyers avoid headset, webcam and laptop mistakes in hybrid work. UC Today explains audio, video and accessibility checks.",
+    "keywords_matched": "hybrid work(6)",
+    "keyword_score": 6,
+    "created_at": "2026-12-09 00:30:57"
   }
 ]
