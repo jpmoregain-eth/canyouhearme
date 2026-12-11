@@ -10,16 +10,6 @@
     "created_at": "2026-12-02 00:30:28"
   },
   {
-    "title": "How Is Diversified Rethinking Intelligent Meeting Room Design?",
-    "link": "https://uctoday.com/how-is-diversified-rethinking-intelligent-meeting-room-design",
-    "source": "UC Today",
-    "published_at": "Thu, 26 Nov 2026 12:01:01 GMT",
-    "summary": "Hybrid work is forcing smarter meeting rooms. UC Today looks at Diversified, Microsoft Teams Rooms, Vanguard and governance for meeting equity.",
-    "keywords_matched": "meeting room(10), microsoft teams(10), hybrid work(6), teams(1)",
-    "keyword_score": 27,
-    "created_at": "2026-11-27 00:30:21"
-  },
-  {
     "title": "Native Rooms or BYOM: Test the Trade-Offs Before Standardizing",
     "link": "https://uctoday.com/native-rooms-or-byom-test-the-trade-offs-before-standardizing",
     "source": "UC Today",
@@ -70,6 +60,16 @@
     "created_at": "2026-12-09 00:30:57"
   },
   {
+    "title": "What Does GN's Hearing Exit Mean for Jabra, Hybrid Work and XR?",
+    "link": "https://uctoday.com/what-does-gns-hearing-exit-mean-for-jabra-hybrid-work-and-xr",
+    "source": "UC Today",
+    "published_at": "Thu, 10 Dec 2026 12:01:00 GMT",
+    "summary": "GN’s hearing sale leaves Jabra leaner and cash-rich, but workplace tech buyers will want proof of growth beyond headsets, XR and hybrid work.",
+    "keywords_matched": "jabra(8), hybrid work(6)",
+    "keyword_score": 14,
+    "created_at": "2026-12-11 00:30:08"
+  },
+  {
     "title": "The Hidden Cost of Enterprise Collaboration Migration",
     "link": "https://uctoday.com/the-hidden-cost-of-enterprise-collaboration-migration-akkadian-cs-0258",
     "source": "UC Today",
@@ -78,6 +78,16 @@
     "keywords_matched": "microsoft teams(10), teams(1), zoom(1), webex(2)",
     "keyword_score": 14,
     "created_at": "2026-12-02 00:30:28"
+  },
+  {
+    "title": "AI Left the Chat Window: 10 New Work Devices Worth Your Budget",
+    "link": "https://uctoday.com/best-ai-work-devices-2026",
+    "source": "UC Today",
+    "published_at": "Thu, 10 Dec 2026 13:31:00 GMT",
+    "summary": "Ten AI work devices launched in 2026, ranked for enterprise buyers: meeting rooms, headsets, wearables and glasses, with prices, market data and risks.",
+    "keywords_matched": "meeting room(10)",
+    "keyword_score": 10,
+    "created_at": "2026-12-11 00:30:08"
   },
   {
     "title": "Google Meet AI Video Recaps: Are Missed Meetings Now Optional?",
@@ -108,6 +118,16 @@
     "keywords_matched": "meeting room(10)",
     "keyword_score": 10,
     "created_at": "2026-12-03 00:30:32"
+  },
+  {
+    "title": "Tencent launches PolyGen 3.0 to turn images and detailed models into game assets",
+    "link": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
+    "source": "TechNode",
+    "published_at": "Thu, 10 Dec 2026 07:09:28 +0000",
+    "summary": "<figure><img alt=\"\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" height=\"683\" src=\"https://i0.wp.com/technode.com/wp-content/uploads/2026/12/feed-20261209-200938.jpg?fit=1024%2C683&amp;ssl=1\" width=\"1024\" /></figure>Tencent has released Hy3D PolyGen 3.0, an AI model that creates low-polygon 3D assets from images or reorganizes the mesh of an existing high-resolution model. A flagship version and a faster Flash version launched together, with the latter generating results i",
+    "keywords_matched": "poly(8)",
+    "keyword_score": 8,
+    "created_at": "2026-12-11 00:30:20"
   },
   {
     "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
