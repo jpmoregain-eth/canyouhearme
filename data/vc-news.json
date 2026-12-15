@@ -20,16 +20,6 @@
     "created_at": "2026-12-02 00:30:28"
   },
   {
-    "title": "Yealink’s Blueprint for AI, Collaboration and Trust",
-    "link": "https://uctoday.com/yealinks-blueprint-for-ai-collaboration-and-trust-yealink-cs-0227",
-    "source": "UC Today",
-    "published_at": "Mon, 30 Nov 2026 17:12:41 GMT",
-    "summary": "Trust now determines AI rollout success as Yealink’s Workplace Forward Summit in Munich tackled AI collaboration, AVIXA, Microsoft and security.",
-    "keywords_matched": "yealink(10), avixa(10)",
-    "keyword_score": 20,
-    "created_at": "2026-12-01 00:30:52"
-  },
-  {
     "title": "UC Cutover and Rollback: A Go/No-Go Checklist for Leaders",
     "link": "https://uctoday.com/uc-cutover-and-rollback-a-go-no-go-checklist-for-leaders",
     "source": "UC Today",
@@ -80,6 +70,16 @@
     "created_at": "2026-12-02 00:30:28"
   },
   {
+    "title": "Which UC User Groups Should You Join in 2027 for AI Advice?",
+    "link": "https://uctoday.com/user-groups-to-join-2027-ai-advice-uc-buyers",
+    "source": "UC Today",
+    "published_at": "Mon, 14 Dec 2026 11:04:00 GMT",
+    "summary": "Which UC user groups should you join in 2027? 24 groups for Teams, Copilot, Mitel, Avaya, Zoom and more, with a comparison table, next dates and FAQ.",
+    "keywords_matched": "avaya(10), teams(1), zoom(1)",
+    "keyword_score": 12,
+    "created_at": "2026-12-15 00:30:14"
+  },
+  {
     "title": "AI Left the Chat Window: 10 New Work Devices Worth Your Budget",
     "link": "https://uctoday.com/best-ai-work-devices-2026",
     "source": "UC Today",
@@ -118,6 +118,16 @@
     "keywords_matched": "meeting room(10)",
     "keyword_score": 10,
     "created_at": "2026-12-03 00:30:32"
+  },
+  {
+    "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+    "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+    "source": "The Verge",
+    "published_at": "2026-12-14T18:29:12-05:00",
+    "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) [&#8230;]",
+    "keywords_matched": "poly(8)",
+    "keyword_score": 8,
+    "created_at": "2026-12-15 00:30:19"
   },
   {
     "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
