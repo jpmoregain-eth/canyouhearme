@@ -1,25 +1,5 @@
 [
   {
-    "title": "Meeting Room Interoperability Test Matrix: More Than Joining the Call",
-    "link": "https://uctoday.com/meeting-room-interoperability-test-matrix-more-than-joining-the-call",
-    "source": "UC Today",
-    "published_at": "Tue, 01 Dec 2026 15:38:56 GMT",
-    "summary": "Why interoperability testing matters for Microsoft Teams, Zoom and Google Meet meeting rooms, from content sharing and captions to security and AI, in UC Today.",
-    "keywords_matched": "meeting room(10), microsoft teams(10), google meet(10), teams(1), zoom(1)",
-    "keyword_score": 32,
-    "created_at": "2026-12-02 00:30:28"
-  },
-  {
-    "title": "Native Rooms or BYOM: Test the Trade-Offs Before Standardizing",
-    "link": "https://uctoday.com/native-rooms-or-byom-test-the-trade-offs-before-standardizing",
-    "source": "UC Today",
-    "published_at": "Tue, 01 Dec 2026 15:34:07 GMT",
-    "summary": "Why the native rooms vs BYOM decision matters: test Microsoft Teams Rooms, Zoom Rooms, audio, security and costs before standardising.",
-    "keywords_matched": "microsoft teams(10), zoom rooms(10), teams(1), zoom(1)",
-    "keyword_score": 22,
-    "created_at": "2026-12-02 00:30:28"
-  },
-  {
     "title": "UC Cutover and Rollback: A Go/No-Go Checklist for Leaders",
     "link": "https://uctoday.com/uc-cutover-and-rollback-a-go-no-go-checklist-for-leaders",
     "source": "UC Today",
@@ -28,16 +8,6 @@
     "keywords_matched": "microsoft teams(10), cisco(5), teams(1), webex(2)",
     "keyword_score": 18,
     "created_at": "2026-12-09 00:30:57"
-  },
-  {
-    "title": "Communications Residency: Storage, Processing and Access Questions",
-    "link": "https://uctoday.com/communications-residency-storage-processing-and-access-questions",
-    "source": "UC Today",
-    "published_at": "Tue, 01 Dec 2026 16:22:44 GMT",
-    "summary": "Know what changed in UC data residency and why it matters: storage, processing, access and AI in Microsoft Teams, Zoom, Cisco, BT and Rainbow Premium. UC Today",
-    "keywords_matched": "microsoft teams(10), cisco(5), teams(1), zoom(1)",
-    "keyword_score": 17,
-    "created_at": "2026-12-02 00:30:28"
   },
   {
     "title": "The Questions IT Should Ask Before Buying Meeting Room AV",
@@ -60,16 +30,6 @@
     "created_at": "2026-12-11 00:30:08"
   },
   {
-    "title": "The Hidden Cost of Enterprise Collaboration Migration",
-    "link": "https://uctoday.com/the-hidden-cost-of-enterprise-collaboration-migration-akkadian-cs-0258",
-    "source": "UC Today",
-    "published_at": "Tue, 01 Dec 2026 13:31:00 GMT",
-    "summary": "Why migration can add technical debt: Akkadian Labs’ Ron Rosansky on governance, assessment and hybrid Webex, Microsoft Teams and Zoom estates in UC Today.",
-    "keywords_matched": "microsoft teams(10), teams(1), zoom(1), webex(2)",
-    "keyword_score": 14,
-    "created_at": "2026-12-02 00:30:28"
-  },
-  {
     "title": "Which UC User Groups Should You Join in 2027 for AI Advice?",
     "link": "https://uctoday.com/user-groups-to-join-2027-ai-advice-uc-buyers",
     "source": "UC Today",
@@ -78,6 +38,16 @@
     "keywords_matched": "avaya(10), teams(1), zoom(1)",
     "keyword_score": 12,
     "created_at": "2026-12-15 00:30:14"
+  },
+  {
+    "title": "What IT Gains When Meeting Room AV Is Treated as an Investment",
+    "link": "https://uctoday.com/what-it-gains-when-meeting-room-av-is-treated-as-an-investment-shure-cs-0245",
+    "source": "UC Today",
+    "published_at": "Tue, 15 Dec 2026 13:31:00 GMT",
+    "summary": "IT can cut support and improve AI meeting capture by treating meeting-room AV as a Shure-backed UC investment, with platform alignment and central management.",
+    "keywords_matched": "meeting room(10)",
+    "keyword_score": 10,
+    "created_at": "2026-12-16 00:30:19"
   },
   {
     "title": "AI Left the Chat Window: 10 New Work Devices Worth Your Budget",
@@ -118,6 +88,16 @@
     "keywords_matched": "meeting room(10)",
     "keyword_score": 10,
     "created_at": "2026-12-03 00:30:32"
+  },
+  {
+    "title": "HP Brings Meeting AI to the PC and Zoom Join to Poly Rooms",
+    "link": "https://uctoday.com/hp-brings-meeting-ai-to-the-pc-and-zoom-join-to-poly-rooms",
+    "source": "UC Today",
+    "published_at": "Tue, 15 Dec 2026 09:01:00 GMT",
+    "summary": "HP's Meeting Agent runs on the PC, with speaker differentiation in Q1 2027 and one-click Zoom join in Poly rooms in a Q2 2027 limited release.",
+    "keywords_matched": "poly(8), zoom(1)",
+    "keyword_score": 9,
+    "created_at": "2026-12-16 00:30:19"
   },
   {
     "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
@@ -168,16 +148,6 @@
     "keywords_matched": "poly(8)",
     "keyword_score": 8,
     "created_at": "2026-12-09 00:31:04"
-  },
-  {
-    "title": "A Hybrid Team Working Agreement You Can Actually Use",
-    "link": "https://uctoday.com/a-hybrid-team-working-agreement-you-can-actually-use",
-    "source": "UC Today",
-    "published_at": "Tue, 01 Dec 2026 16:04:12 GMT",
-    "summary": "A clearer hybrid working agreement helps teams fix availability, decisions and hand-offs; UC Today explains how to use policy, Owl Labs and Unilever.",
-    "keywords_matched": "hybrid work(6), teams(1)",
-    "keyword_score": 7,
-    "created_at": "2026-12-02 00:30:28"
   },
   {
     "title": "Workplace Device Acceptance Tests: Audio, Video and Accessibility",
