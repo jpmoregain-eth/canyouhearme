@@ -1,5 +1,15 @@
 [
   {
+    "title": "HP's Bet: The Meeting Room as an AI Capture Surface",
+    "link": "https://uctoday.com/hps-bet-the-meeting-room-as-an-ai-capture-surface",
+    "source": "UC Today",
+    "published_at": "Wed, 16 Dec 2026 17:16:45 GMT",
+    "summary": "Analyst Craig Durr on HP Amplify 2026: how HP IQ, Project Clarity and Poly rooms fit its AI-at-the-edge strategy, what ships when and what UC buyers should ask.",
+    "keywords_matched": "meeting room(10), poly(8)",
+    "keyword_score": 18,
+    "created_at": "2026-12-17 00:30:24"
+  },
+  {
     "title": "UC Cutover and Rollback: A Go/No-Go Checklist for Leaders",
     "link": "https://uctoday.com/uc-cutover-and-rollback-a-go-no-go-checklist-for-leaders",
     "source": "UC Today",
@@ -40,6 +50,26 @@
     "created_at": "2026-12-15 00:30:14"
   },
   {
+    "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+    "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+    "source": "The Verge",
+    "published_at": "2026-12-16T15:21:56-05:00",
+    "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time [&#8230;]",
+    "keywords_matched": "pro av(10)",
+    "keyword_score": 10,
+    "created_at": "2026-12-17 00:30:31"
+  },
+  {
+    "title": "What the LA Clippers Can Teach IT Leaders About Technology",
+    "link": "https://uctoday.com/what-the-la-clippers-can-teach-it-leaders-about-technology",
+    "source": "UC Today",
+    "published_at": "Wed, 16 Dec 2026 15:40:22 GMT",
+    "summary": "Zeus Kerravala on how the LA Clippers and Intuit Dome pick technology, and why Neat-equipped conference rooms get the same standard as the fan experience.",
+    "keywords_matched": "conference room(10)",
+    "keyword_score": 10,
+    "created_at": "2026-12-17 00:30:24"
+  },
+  {
     "title": "What IT Gains When Meeting Room AV Is Treated as an Investment",
     "link": "https://uctoday.com/what-it-gains-when-meeting-room-av-is-treated-as-an-investment-shure-cs-0245",
     "source": "UC Today",
@@ -68,26 +98,6 @@
     "keywords_matched": "google meet(10)",
     "keyword_score": 10,
     "created_at": "2026-12-10 00:30:07"
-  },
-  {
-    "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
-    "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-    "source": "The Verge",
-    "published_at": "2026-12-02T17:02:39-05:00",
-    "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the [&#8230;]",
-    "keywords_matched": "google meet(10)",
-    "keyword_score": 10,
-    "created_at": "2026-12-03 00:30:38"
-  },
-  {
-    "title": "Why You Need to Look Beyond Purchase Price in Meeting Rooms",
-    "link": "https://uctoday.com/why-you-need-to-look-beyond-purchase-price-in-meeting-rooms-shure-cs-0245",
-    "source": "UC Today",
-    "published_at": "Wed, 02 Dec 2026 13:31:00 GMT",
-    "summary": "Why meeting-room AV total cost matters beyond purchase price, as UC Today explores Shure, IDC, AI-enabled collaboration, support load and productivity.",
-    "keywords_matched": "meeting room(10)",
-    "keyword_score": 10,
-    "created_at": "2026-12-03 00:30:32"
   },
   {
     "title": "HP Brings Meeting AI to the PC and Zoom Join to Poly Rooms",
